@@ -176,7 +176,7 @@ Las contribuciones son bienvenidas:
 
 ## 👨‍💻 Autor
 
-**Tu Nombre** - [@tu-usuario](https://github.com/tu-usuario)
+**Tu Nombre** - [@CAZPFITL](https://github.com/CAZPFITL)
 
 ---
 
